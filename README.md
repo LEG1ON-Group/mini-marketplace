@@ -1,16 +1,22 @@
-# React + Vite
+# Mini Marketplace
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Ism
+Rahmatulloh Nosiriy
 
-Currently, two official plugins are available:
+## Vazifa qancha vaqt oldi
+1 soat 30 daqiqa
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Qiyin bo‘lgan joylar
+- Vanilla JS va Reactni 1 ta projectda birlashtirish
+- Vanilla JS dagi fetch bilan React JS dagi fetchni birga ishlashini taminlash 
+- Responsive dizayn bilan ishlashda sizelarni togirlash 
 
-## React Compiler
+## Interfeys skrinshotlari
+### Bosh sahifa
+![Bosh sahifa](screenshots/home.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Demo havolasi
+https://click-internship-mini-marketplace.netlify.app/
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## GitHub repository
+[Mini Marketplace GitHub reposi](https://github.com/LEG1ON-Group/mini-marketplace)
